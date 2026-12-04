@@ -1,0 +1,20 @@
+# TP4 – CampusBudget
+## Réponses aux questions de réflexion
+# TP4 – CampusBudget
+## Réponses aux questions de réflexion
+
+**1. Pourquoi faut-il conserver un identifiant stable lorsqu’on modifie un élément ?**
+
+Il faut conserver le même identifiant pour reconnaître la dépense modifiée et éviter de créer un nouvel élément. Cela permet aussi de modifier uniquement la dépense sélectionnée.
+
+**2. Qu’arrive-t-il au formulaire si l’utilisateur annule une modification ?**
+
+Le formulaire revient au mode ajout, les champs sont réinitialisés et les données de la dépense restent inchangées.
+
+**3. Pourquoi recalculer le total sur toutes les dépenses, même si seules les dépenses en attente sont visibles ?**
+
+Parce que le filtre concerne uniquement l'affichage des dépenses. Les statistiques doivent prendre en compte toutes les dépenses pour représenter correctement le budget.
+
+## Différence entre map() et filter()
+
+Dans notre application, `map()` permet de parcourir le tableau et de créer un nouveau tableau en modifiant une dépense, par exemple pour changer son statut ou ses informations. En revanche, `filter()` permet de sélectionner les dépenses qui respectent une condition, comme afficher uniquement les dépenses en attente ou supprimer une dépense. Ces deux méthodes permettent de conserver le tableau initial sans le modifier directement.
